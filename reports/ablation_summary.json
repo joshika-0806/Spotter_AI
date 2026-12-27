@@ -1,0 +1,28 @@
+{
+  "negative_weight_ablation": [
+    {
+      "Mode": "abs",
+      "Oct_MAE": 108.4,
+      "NegWeight_Subset_MAE": 84.12,
+      "NegWeight_Count": 33
+    },
+    {
+      "Mode": "nan",
+      "Oct_MAE": 107.85,
+      "NegWeight_Subset_MAE": 96.57,
+      "NegWeight_Count": 33
+    }
+  ],
+  "unseen_city_ablation": [
+    {
+      "Use_City_OHE": false,
+      "GroupKFold_MAE": 86.47,
+      "GroupKFold_Core_MAE": 36.33
+    },
+    {
+      "Use_City_OHE": true,
+      "GroupKFold_MAE": 86.43,
+      "GroupKFold_Core_MAE": 36.29
+    }
+  ]
+}

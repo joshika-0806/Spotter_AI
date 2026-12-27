@@ -1,0 +1,58 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+.venv_test/
+venv/
+env/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary test outputs
+validation_predictions_test.csv
+data/december_predictions_test.csv
+
+# Logs
+*.log
+
+# Secrets
+.env
+.env.*
+*.secret
+*.key
+
+# Legacy artifacts
+legacy/*.pkl
+
+# Legacy experiments and backups
+legacy/
+*.backup
+
+.venv_clean/
+
+# Generated prediction and audit outputs
+validation_predictions.csv
+reports/test_predictions_audit.csv
+
+# Assessment datasets - do not publish without permission
+data/train-test.csv
+data/validation.csv
+data/validation-predictions-template.csv
+
+# Temporary generated outputs
+data/december_predictions_test.csv
+validation_predictions.csv
+reports/test_predictions_audit.csv
+scorer_results/
+
+# Python environments
+.venv_clean/
