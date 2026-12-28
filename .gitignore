@@ -56,3 +56,10 @@ scorer_results/
 
 # Python environments
 .venv_clean/
+
+# Private assessment files
+data/
+FINAL_SUBMISSION_CHECKLIST.md
+validation_predictions*.csv
+scorer_results/
+
